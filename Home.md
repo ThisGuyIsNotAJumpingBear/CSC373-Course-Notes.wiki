@@ -1,4 +1,4 @@
-Welcome to the Algorithm-CourseNotes wiki!
+Welcome to the wiki!
 
 This wiki includes sections listed below:
 
