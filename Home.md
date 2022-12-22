@@ -3,9 +3,9 @@ Welcome to the wiki!
 This wiki includes sections listed below:
 
 - [Divide and Conquer](https://github.com/ThisGuyIsNotAJumpingBear/CSC373-Course-Notes/wiki/1.-Divide-&-Conquer)
-- Greedy
-- Dynamic Programming
-- Network Flows
-- NP-completeness
-- NP-complete problems and Reduction
-- Approximation algorithms
+- [Greedy](https://github.com/ThisGuyIsNotAJumpingBear/CSC373-Course-Notes/wiki/2.-Greedy-Algorithms)
+- [Dynamic Programming]()
+- [Network Flows]()
+- [NP-completeness]()
+- [NP-complete problems and Reduction]()
+- [Approximation algorithms]()
