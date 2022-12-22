@@ -7,5 +7,5 @@ This wiki includes sections listed below:
 - [Dynamic Programming](https://github.com/ThisGuyIsNotAJumpingBear/CSC373-Course-Notes/wiki/3.-Dynamic-Programming)
 - [Network Flows](https://github.com/ThisGuyIsNotAJumpingBear/CSC373-Course-Notes/wiki/4.-Network-Flows)
 - [NP-completeness](https://github.com/ThisGuyIsNotAJumpingBear/CSC373-Course-Notes/wiki/5.-NP-Completeness)
-- [NP-complete problems and Reduction]()
+- [NP-complete problems and Reduction](https://github.com/ThisGuyIsNotAJumpingBear/CSC373-Course-Notes/wiki/6.-NP-Complete-Problems-and-Reduction)
 - [Approximation algorithms]()
