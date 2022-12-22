@@ -1,4 +1,3 @@
-# Divide and Conquer
 
 Divide and Conquer problems are problems with size $n$ that can be recursively solved by *dividing* into $a$ subproblems with size $\frac{n}{b}$. The subproblems are identical to the original one and can be separated again until they meet the base case.
 
