@@ -9,3 +9,5 @@ This wiki includes sections listed below:
 - [NP-completeness](https://github.com/ThisGuyIsNotAJumpingBear/CSC373-Course-Notes/wiki/5.-NP-Completeness)
 - [NP-complete problems and Reduction](https://github.com/ThisGuyIsNotAJumpingBear/CSC373-Course-Notes/wiki/6.-NP-Complete-Problems-and-Reduction)
 - [Approximation algorithms](https://github.com/ThisGuyIsNotAJumpingBear/CSC373-Course-Notes/wiki/7.-Approximation-Algorithms-and-More)
+
+Click any section above to start
