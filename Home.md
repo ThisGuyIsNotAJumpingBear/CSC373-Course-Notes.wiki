@@ -6,6 +6,6 @@ This wiki includes sections listed below:
 - [Greedy](https://github.com/ThisGuyIsNotAJumpingBear/CSC373-Course-Notes/wiki/2.-Greedy-Algorithms)
 - [Dynamic Programming](https://github.com/ThisGuyIsNotAJumpingBear/CSC373-Course-Notes/wiki/3.-Dynamic-Programming)
 - [Network Flows](https://github.com/ThisGuyIsNotAJumpingBear/CSC373-Course-Notes/wiki/4.-Network-Flows)
-- [NP-completeness]()
+- [NP-completeness](https://github.com/ThisGuyIsNotAJumpingBear/CSC373-Course-Notes/wiki/5.-NP-Completeness)
 - [NP-complete problems and Reduction]()
 - [Approximation algorithms]()
