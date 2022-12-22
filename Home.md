@@ -8,4 +8,4 @@ This wiki includes sections listed below:
 - [Network Flows](https://github.com/ThisGuyIsNotAJumpingBear/CSC373-Course-Notes/wiki/4.-Network-Flows)
 - [NP-completeness](https://github.com/ThisGuyIsNotAJumpingBear/CSC373-Course-Notes/wiki/5.-NP-Completeness)
 - [NP-complete problems and Reduction](https://github.com/ThisGuyIsNotAJumpingBear/CSC373-Course-Notes/wiki/6.-NP-Complete-Problems-and-Reduction)
-- [Approximation algorithms]()
+- [Approximation algorithms](https://github.com/ThisGuyIsNotAJumpingBear/CSC373-Course-Notes/wiki/7.-Approximation-Algorithms-and-More)
