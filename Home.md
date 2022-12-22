@@ -2,7 +2,7 @@ Welcome to the wiki!
 
 This wiki includes sections listed below:
 
-- [Divide and Conquer](https://github.com/ThisGuyIsNotAJumpingBear/CSC373-Course-Notes/wiki/Divide-&-Conquer)
+- [Divide and Conquer](https://github.com/ThisGuyIsNotAJumpingBear/CSC373-Course-Notes/wiki/1.-Divide-&-Conquer)
 - Greedy
 - Dynamic Programming
 - Network Flows
