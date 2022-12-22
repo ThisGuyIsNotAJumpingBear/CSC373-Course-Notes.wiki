@@ -1,1 +1,1 @@
-[Back to Home](https://github.com/ThisGuyIsNotAJumpingBear/CSC373-Course-Notes/wiki)
+Back to [Home](https://github.com/ThisGuyIsNotAJumpingBear/CSC373-Course-Notes/wiki)
